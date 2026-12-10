@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600"><title>PDF sample output screenshot</title><rect width="100%" height="100%" fill="#fff"/><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASUAAACjAQAAAADkgjWrAAAEtUlEQVR42u2Xz29UVRTHP3PnlT4IMJfYRVVsnz8SExfyY6WJbW+RpYn+B3ZhgssmLKyK7S12gQkhXbKRVv4AaQgmGg3zWtHIhtY9P14VnBK1cwdG+mb65h0XLQT7ZmA2xJDM3b3kk3POPTnf+30nJzz+1BTtnP+HenCBpdbUvMUCyxo01LrqkyuNT1a2YLIoqYhIKiKLIjK4vlZufLwoD59Ywa2D2j9LKv2fHKjDYOrixFvamjEonCqP/omSufqNGBaU9tUPwVYqqkZMnSdNnr3gdmzEwoZbqcp0MM4kSvkfag8Wdmg/zmfu2G8j60ekjd73HGDuudi7lqGcC1QSoHLxnAYuKu3XjptMV3VksaSK064Oh1IXr30dZe7oAuwIKifvBPFGLL9n/9auhh/NdOeLkqQ7a9G6yHjNRvtul/7b1dxTP4Ud6klQjfCxmIQTqYjI2oyIiBuSJid+oO3SkIjIXWlKKfQ/B7V/lsLQC/UVvFZ1ufKp8uifMH6+DknL6nsiO3We1UYwBQ3bqvojF5P1olTW/zgqIv0t6to3HeFH5BsvVgHbImPkguPJLHdy8S+AaZFxce1MKkVZ+1TOlURmWnWCwNoIviICZltkXB5d/mIqwB3XGirNMz6s7ShoR9thW5Mz2w7VMC2pzpvToTpUh+pQT4AyrEDNtBOr2zzK3aP7njQkYl89sW3o9ytbLT72WJ3Z9EQDnx6J1/CzJqLY882AUScu10w4TaopEu3OJPQIB16/8cbIjYmRSKNWGWb33y9nYwU/m/CY3u4TGlI9V+TSjmaOPBoMeq6AMQHq9vQwptqECk6yYHWlZkJIu8MixZ5msQ5jTju9bg0ozTAfrDahjCN0lKsmnCZ1rsjFZ5rcsbyTQXSszYhG6XiYcOlA5q9CltfiQp4rY6cLi1Irnd6txt/P9D4nQKOxrR0XVe1MjorbmsKex1Add3/SVPXxVP3Rsebt5jjiQ8MYcvPU/Cnm37Si7lDZ5W9s5SIiUhO5K1JLipJcn5DygMjRGVmviFzd3MqHCocHfi31B3qFulhyuRA5BFWIqxv/lIqgMO5i7n1541wMVc+SOIhAtMHz4cXNrXwZM7k9SYIx2GUsSluWLOkouL9gYnMr34t3VaPuneilPGKJsfRBbucc/iUwGhT9o79hlbvUeC0Gz1g8ZzluoWuJaC+CA4XTfVij38qv+qCxOG0Bkm6DnoLcZldvQlz2UhWvQGjxMWKgTkD4o0036tKu31HVE3lGIQksURkmL+IREjRs7v5WfqZPSvNJX+H5ksRj3bI4L4l8LiUnMlSTWtL9YCt3LmhHQ66dyZnTbVAy6zrafsq1vfDw5/KOkjd7/sJ0hrq28QKoBB/67uSu8vbhuQw1XJsoHB64/NPLgb9CmgK5zHar4PtBF5N+d/3cGCilMZX1bF1h9RqDk9u9Ru8YpKkLQ1/ZrIv6Htuu6kRt83tREhj4rEmsyrENbT8XQ5p3sJxv4sjv3tzQduyDSh2msmAzjlyMky7idS/Nx9XeVBFiGtlYgyfzjh59LM8oqFQbwqkgQ93qOrTf8nvXS3u+hVSVX1kmaqEhF+1vQ0NRO6pFt/MCyIjuaPuppv4FB37mzE1VW60AAAAASUVORK5CYII=" x="0" y="0" width="1000" height="600" preserveAspectRatio="xMidYMid meet"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="248" viewBox="0 0 620 248">
+<rect width="620" height="248" rx="12" fill="#111827"/>
+<g font-family="monospace" font-size="18" font-weight="400">
+<text x="32" y="46" fill="#f9fafb">Enter Text: THILAK</text>
+<text x="32" y="78" fill="#f9fafb">Enter Key: 5</text>
+
+<text x="32" y="142" fill="#f9fafb">Original: THILAK</text>
+<text x="32" y="174" fill="#f9fafb">Encrypted: 61 7D 7C 79 74 7E</text>
+<text x="32" y="206" fill="#f9fafb">Decrypted: THILAK</text>
+</g>
+</svg>
