@@ -47,5 +47,4 @@ int main()
 ![AES output](images/output.svg)
 
 ## Result
-## Result
 The C program for encryption and decryption was executed successfully with user input.
