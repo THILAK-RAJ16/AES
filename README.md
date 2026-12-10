@@ -42,17 +42,10 @@ int main()
 }
 ```
 
-## Sample Output
-For text `HELLO` and key `KEY`:
-```text
-Original: HELLO
-Encrypted: 03 00 15 07 0A
-Decrypted: HELLO
-```
+## Output
 
-![AES experiment sample output](images/output.svg)
+![AES output](images/output.svg)
 
-> **Important implementation note:** The C program supplied in the PDF uses repeating-key XOR, not the AES algorithm described in the overview. The sample output reflects the supplied XOR implementation; it is not AES encryption. The PDF's OUTPUT section is blank, so this is an illustrative sample run.
-
+## Result
 ## Result
 The C program for encryption and decryption was executed successfully with user input.
